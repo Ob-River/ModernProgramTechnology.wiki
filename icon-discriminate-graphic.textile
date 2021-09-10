@@ -1,0 +1,79 @@
+搜索 Search 🔍
+缩放 （放大、缩小）
+聚焦 
+探索 Explore
+发现 💡
+更多 
+（帮助 Help 🔰）
+插件、模块 Add-on 
+（联系我们 Contact us ☎️）
+关注我们 Follow us
+反馈与售后服务 💬
+销售
+保养
+维修
+关于 About 
+版权
+品牌 
+测量 
+设置 Setting 設定 配置 config ⚙️
+程序异错 Bug 🐞
+错误 error 🚫
+严重错误  ❌
+万维网 WWW 🌐
+提醒；警告；注意 caution ⚠️
+目前可以，未来是否可以未知
+目前可以，过段时间后不行
+目前可以，未来不行
+道德上不行
+不行，后果轻
+不行，后果严重
+不行，后果毁灭
+可能感到疑问的地方；这个意味着什么 ❓
+增加 、添加、插入 
+草稿箱
+有在知道时限下的宽裕，倒计时到0即开始
+点击确认完成即开始
+准备执行中
+执行中
+完成准备中
+已完成
+草稿已存本机
+草稿已存服务器
+回收 ♻ ゴミ箱
+删除 delete
+是 yes はい　否 no いいえ　确认 確認　取消 キャンセル　
+主页、起点 homeホーム（ページ）
+上一页 🔼
+下一页 🔽
+暂停
+播放
+快进
+快退
+前进35秒
+后退15秒
+设为a点 设为b点 a-b重复
+浏览历史
+稍后再看
+置顶
+解除；释放
+保存、存档 セーブ
+信息 massage box
+收信 recrived massage
+发信  插眼 focus 赞 like イイね 谢谢 thanks 点赞 👍🏻
+喜欢、支持、认同、推荐 ❤️
+收藏 ⭐️
+送花、投币 🌹
+反对 👎🏻
+没价值、无意义 🦴
+邀请ta、at谁、提及ta
+谢邀 🍆
+设备 devices
+路线 road
+文件files ファイル　文档 documents ドキュメント　图片 pictures 写真　音楽　ビデオ　アプリ　クリーナー　ファイルログ（ロガー）　クラウド　投入　編集　ネットワーク　ダウンロード　ＰＣ連絡　暗号化　compressed圧縮ファイル　センダー　分析　内部ストレージ　外部ストレージ（ＳＤカード）　ROM 　RAM
+版本号 バージョン　apk包名 パッケージ名　存储体积サイズ 文档中心 docs 说明文档 documention 问答 QandA 案例 samples 举例 examples 分布式distribute
+属性 プロパティ　元数据　デフォルト
+
+
+スキン　ボタン theme テーマ
+用户与用户组，计算机与计算机域 对象类型 administrator  user  replica  network operator  computer manage operator  guest  backup operator   virtual machine operator  driver operator  （cryptography-can）
